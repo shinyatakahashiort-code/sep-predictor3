@@ -1,0 +1,47 @@
+{
+  "ensemble_models": [
+    "MLP",
+    "Gradient Boosting",
+    "CatBoost",
+    "Linear Regression",
+    "Ridge",
+    "Extra Trees",
+    "LightGBM",
+    "XGBoost",
+    "Random Forest",
+    "Lasso"
+  ],
+  "saved_model_files": {
+    "MLP": "MLP",
+    "Gradient Boosting": "Gradient_Boosting",
+    "CatBoost": "CatBoost",
+    "Linear Regression": "Linear_Regression",
+    "Ridge": "Ridge",
+    "Extra Trees": "Extra_Trees",
+    "LightGBM": "LightGBM",
+    "XGBoost": "XGBoost",
+    "Random Forest": "Random_Forest",
+    "Lasso": "Lasso"
+  },
+  "features": [
+    "年齢",
+    "性別",
+    "K（AVG）",
+    "AL",
+    "LT",
+    "ACD"
+  ],
+  "performance": {
+    "mlp": {
+      "test_r2": 0.9478,
+      "test_rmse": 0.7904,
+      "test_mae": 0.601
+    },
+    "ensemble": {
+      "test_r2": 0.9326,
+      "test_rmse": 0.898,
+      "test_mae": 0.6572,
+      "num_models": 10
+    }
+  }
+}
