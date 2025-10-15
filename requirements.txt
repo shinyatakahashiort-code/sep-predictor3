@@ -5,3 +5,6 @@ pandas
 scikit-learn
 plotly
 openpyxl
+xgboost
+lightgbm
+catboost
